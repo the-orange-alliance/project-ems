@@ -60,7 +60,7 @@
     "passport-local": "^1.0.0",
     "socket.io": "^4.8.3",
     "winston": "^3.19.0",
-    "ws": "^8.21.1"
+    "ws": "^8.23.0"
   },
   "optionalDependencies": {
     "bufferutil": "^4.1.0",
